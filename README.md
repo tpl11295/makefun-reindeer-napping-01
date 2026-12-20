@@ -1,11 +1,15 @@
-# Santa's Reindeer Caught Napping on the Job: One Image
+# One Image: Santa's Reindeer Caught Napping on the Job
 
 ![Bounty](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df.svg)
 ![Rank](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/tpl11295/makefun-reindeer-napping-01/rank.svg)
 ![Reward](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/tpl11295/makefun-reindeer-napping-01/reward.svg)
 
-Entry for [One Image: Santa's Reindeer Caught Napping on the Job](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df) on make.fun.
+Bounty: [One Image: Santa's Reindeer Caught Napping on the Job](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
 
-The program writes one original 1024x1024 picture to `/output/entry.png`: a reindeer fast asleep with its head resting on a giant red present, its harness half slipped off with a strap and bell dangling onto the snow, while a loaded red sleigh waits behind it under a warm lantern glow — "Zzz".
+A warm picture-book cartoon of Santa's reindeer asleep on the job: curled up
+with its head resting on a giant red present, its harness slipped halfway off,
+while the loaded red sleigh waits patiently behind it and a little "Zzz"
+floats above its head. The night's most important delivery is on hold because
+its engine fell asleep on the cargo.
 
-The picture is an original warm picture-book cartoon illustration made for this entry, embedded in `main.py` as base64 so the program is fully self-contained.
+Run `main.py` to reproduce the image as `/output/entry.png`.
